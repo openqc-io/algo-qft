@@ -1,0 +1,33 @@
+{
+  "id": "quantum-fourier-transform",
+  "name": "Quantum Fourier Transform",
+  "category": "transform",
+  "description": "4-qubit Quantum Fourier Transform (QFT): the quantum analogue of the discrete Fourier transform.",
+  "long_description": "The Quantum Fourier Transform is the quantum analogue of the discrete Fourier transform and is a key subroutine in Shor's algorithm, QPE, and many other quantum algorithms. For n qubits it produces an exponential speedup over the classical FFT: O(n\u00b2) gates vs O(n\u00b72\u207f) classical operations. The circuit applies Hadamard + controlled phase rotations in a butterfly pattern, followed by a bit-reversal swap network.",
+  "difficulty": "intermediate",
+  "qubit_count": 4,
+  "clbit_count": 4,
+  "gate_count": 16,
+  "depth": 8,
+  "tags": [
+    "qft",
+    "fourier-transform",
+    "subroutine",
+    "shor",
+    "phase-estimation"
+  ],
+  "circuit_formats": [
+    "qasm2"
+  ],
+  "source_file": "circuit.qasm",
+  "expected_output": "Fourier-transformed basis state; depends on input state",
+  "references": [
+    {
+      "title": "Coppersmith, D. (1994). An Approximate Fourier Transform Useful in Quantum Factoring. IBM Research Report RC19642",
+      "url": "https://arxiv.org/abs/quant-ph/0201067"
+    }
+  ],
+  "author": "OpenQC Community",
+  "license": "MIT",
+  "version": "1.0.0"
+}
