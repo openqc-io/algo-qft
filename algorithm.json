@@ -1,0 +1,28 @@
+{
+  "slug": "qft",
+  "name": "Quantum Fourier Transform",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "4-qubit QFT: the quantum analogue of the discrete Fourier transform.",
+  "industries": [
+    "education"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 4,
+  "tags": [
+    "qft",
+    "fourier",
+    "subroutine"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "year_introduced": 1994
+  }
+}
